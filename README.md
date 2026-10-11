@@ -2,13 +2,10 @@
 ### Open for work, contact me [here](mailto:mohamad.tout.business@gmail.com)
 
 ## I'm currently working on:
-1. Developing an MDM solution for Schools
-2. Maintaining a Cordova/PHP/Ajax Project
+1. Developing an SaaS Solution for Schools
+2. Maintaining several pure PHP large systems
 3. Working on a Next.js/Typescript/PostgreSQL Personal Project
-
-## I'm currently learning:
-1. CSS Animations Best Practices
-2. UI/UX Design through Figma
+4. Enhancing Diffcat, my flutter based Project
 
 ## Experience with:
 1. NodeJS Libraries and Frameworks: React, Angular, Next.js, Vue.js, ExpressJs, FastifyJs
@@ -18,3 +15,9 @@
 5. Algorithms Development with C++
 6. Data Structures with Java
 7. Mobile Development with Flutter
+
+## Things to learn next on my List (when I get some free time :D )
+1. Nest.js
+2. Elixir
+3. Ruby On Rails
+4. Rust
