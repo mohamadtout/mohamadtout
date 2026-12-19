@@ -1,11 +1,11 @@
-### My short term goal is to be a Full-Stack Developer, ready to quickly pick up any new technology, ready to get a hold of any complex project and understand how it works to maintain it and develop it to my best ability
+### Ready to pick up any new technology, experience in maintaining and enhancing complex systems
 ### Open for work, contact me [here](mailto:mohamad.tout.business@gmail.com)
 
 ## I'm currently working on:
-1. Developing an SaaS Solution for Schools
-2. Maintaining several pure PHP large systems
-3. Working on a Next.js/Typescript/PostgreSQL Personal Project
-4. Enhancing Diffcat, my flutter based Project
+1. Developing and Maintaining [SchoolFace](https://schoolface.app), a SaaS Solution for Schools
+2. Developing an ERP Complex System with multiple Abstraction Layers in Go
+3. Working on a Rust FFI Multi-Platform (Kotlin, Swift, WinUI) Project
+4. Working on a Next.js/Typescript/PostgreSQL Personal Project
 
 ## Experience with:
 1. NodeJS Libraries and Frameworks: React, Angular, Next.js, Vue.js, ExpressJs, FastifyJs
@@ -20,4 +20,3 @@
 1. Nest.js
 2. Elixir
 3. Ruby On Rails
-4. Rust
